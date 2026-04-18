@@ -1,0 +1,88 @@
+{
+  "reaction": "243Am(48Ca,3n)288Mc",
+  "sigma_prod_pb": 8.5,
+  "target_thickness_g_cm2": 0.0008,
+  "target_purity": 0.75,
+  "eps_recoil": 0.35,
+  "eps_chem": 0.6,
+  "eps_det": 0.55,
+  "atoms_per_day_current_0.4pmuA": 0.3149055515434752,
+  "atoms_per_day_goal_1.0pmuA": 0.7872638788586878,
+  "atoms_per_day_upgrade_3.0pmuA": 2.3617916365760636,
+  "requirement_3bin_array": {
+    "sigma_4.0": {
+      "N_atoms": 1,
+      "days": {
+        "I=0.4_pmuA": 3.2,
+        "I=1.0_pmuA": 1.3,
+        "I=2.0_pmuA": 0.6,
+        "I=3.0_pmuA": 0.4
+      }
+    },
+    "sigma_2.0": {
+      "N_atoms": 4,
+      "days": {
+        "I=0.4_pmuA": 12.7,
+        "I=1.0_pmuA": 5.1,
+        "I=2.0_pmuA": 2.5,
+        "I=3.0_pmuA": 1.7
+      }
+    },
+    "sigma_1.0": {
+      "N_atoms": 14,
+      "days": {
+        "I=0.4_pmuA": 44.5,
+        "I=1.0_pmuA": 17.8,
+        "I=2.0_pmuA": 8.9,
+        "I=3.0_pmuA": 5.9
+      }
+    },
+    "sigma_0.5": {
+      "N_atoms": 55,
+      "days": {
+        "I=0.4_pmuA": 174.7,
+        "I=1.0_pmuA": 69.9,
+        "I=2.0_pmuA": 34.9,
+        "I=3.0_pmuA": 23.3
+      }
+    }
+  },
+  "requirement_8bin_array": {
+    "sigma_4.0": {
+      "N_atoms": 1,
+      "days": {
+        "I=0.4_pmuA": 3.2,
+        "I=1.0_pmuA": 1.3,
+        "I=2.0_pmuA": 0.6,
+        "I=3.0_pmuA": 0.4
+      }
+    },
+    "sigma_2.0": {
+      "N_atoms": 1,
+      "days": {
+        "I=0.4_pmuA": 3.2,
+        "I=1.0_pmuA": 1.3,
+        "I=2.0_pmuA": 0.6,
+        "I=3.0_pmuA": 0.4
+      }
+    },
+    "sigma_1.0": {
+      "N_atoms": 3,
+      "days": {
+        "I=0.4_pmuA": 9.5,
+        "I=1.0_pmuA": 3.8,
+        "I=2.0_pmuA": 1.9,
+        "I=3.0_pmuA": 1.3
+      }
+    },
+    "sigma_0.5": {
+      "N_atoms": 9,
+      "days": {
+        "I=0.4_pmuA": 28.6,
+        "I=1.0_pmuA": 11.4,
+        "I=2.0_pmuA": 5.7,
+        "I=3.0_pmuA": 3.8
+      }
+    }
+  }
+}

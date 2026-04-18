@@ -1,0 +1,46 @@
+{
+  "dH_reference_kJ": 54.0,
+  "sensitivities": {
+    "x_bar_m": 0.0679727089287026,
+    "tau_a_s": 0.0004185537482938329,
+    "dDH_dtau0_per_s": -24373839490000.0,
+    "dDH_dT_per_K": 0.18420603786457446,
+    "dDH_dvgas_per_mps": 0.4227063558963134,
+    "dDH_dtb_per_s": 121869.19744999999,
+    "dDH_dthalf_per_s": 14.93480058600522
+  },
+  "nuisance_inputs": {
+    "tau_0": {
+      "value": 1e-13,
+      "sigma": 1e-13
+    },
+    "T": {
+      "value": 300.0,
+      "sigma": 5.0
+    },
+    "v_gas": {
+      "value": null,
+      "sigma_rel": 0.1
+    },
+    "t_b": {
+      "value": 2e-05,
+      "sigma_rel": 0.5
+    },
+    "t_half": {
+      "value": 0.171,
+      "sigma": 0.015
+    }
+  },
+  "contributions_kJ": {
+    "tau_0": 2.437383949,
+    "T": 0.9210301893228723,
+    "v_gas": 0.25538509002068926,
+    "t_b": 1.2186919745,
+    "t_half": 0.2240220087900783
+  },
+  "syst_quadrature_kJ": 2.896507320519816,
+  "stat_CRLB_N4_kJ": 1.8430244519362142,
+  "total_kJ": 3.433146339476322,
+  "paper_reported_kJ_plus": 11.0,
+  "paper_reported_kJ_minus": 5.0
+}
